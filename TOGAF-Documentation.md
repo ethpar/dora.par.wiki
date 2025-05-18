@@ -1,3 +1,7 @@
+> **Source**: [TOGAF/architecture_documentation.md](https://github.com/ethpar/dora.par/blob/main/TOGAF/architecture_documentation.md)
+> 
+> **Last Updated**: 2025-05-18
+
 # Dora Block Explorer - TOGAF Architecture Documentation
 
 ## 1. Architecture Vision
